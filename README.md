@@ -1,0 +1,76 @@
+# Python from Scratch
+
+[![CI](https://github.com/Gael-Majestic/python-from-scratch/actions/workflows/ci.yml/badge.svg)](https://github.com/Gael-Majestic/python-from-scratch/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/python-3.11%20%7C%203.12%20%7C%203.13%20%7C%203.14-blue)
+
+A complete Python course for absolute beginners, in 25 lectures. It starts with what a program is
+and ends with object-oriented design, testing and a finished application. The aim is not only to
+learn the syntax but to understand **how logic works in code**: what the computer does with each
+line, how to plan a program before writing it, and how to find out why it does not do what you
+expected.
+
+Every lecture contains:
+
+- explanations with **illustrations** of what happens inside the computer (memory diagrams, trace
+  tables, flowcharts, class diagrams);
+- **runnable examples** that print what they demonstrate and check their own results;
+- **"how to think about it"** advice, and the **common mistakes** beginners make;
+- **exercises**, with worked **solutions** in `solutions.py`.
+
+All examples and solutions are run automatically on Python 3.11 to 3.14 every time the course changes,
+so the code you read is code that works.
+
+## Syllabus
+
+| # | Lecture | Key ideas |
+|---|---|---|
+
+## How to use this course
+
+1. Install Python 3.11 or newer from [python.org](https://www.python.org/downloads/) (on Windows, tick
+   *Add python.exe to PATH*). Check with `python --version`.
+2. Get the course: `git clone https://github.com/Gael-Majestic/python-from-scratch.git`, or download
+   the ZIP from GitHub.
+3. Follow the lectures in order. For each one: read the text, **type** the small snippets yourself
+   (do not copy and paste: typing is how your fingers and eyes learn), run the examples, then do the
+   exercises before looking at the solutions.
+
+```bash
+cd python-from-scratch
+python lectures/01-getting-started/examples/hello.py      # run one example
+python lectures/01-getting-started/solutions.py           # check the solutions
+```
+
+An editor helps: [Visual Studio Code](https://code.visualstudio.com/) with the Python extension, or
+[Thonny](https://thonny.org/), which is made for beginners and shows variables changing step by step.
+
+To run all the checks yourself: `pip install -r requirements-dev.txt` then `pytest`.
+
+## How the course is organised
+
+```text
+lectures/
+  01-getting-started/
+    README.md        the lecture: read this first
+    examples/        programs that demonstrate the lecture (run them, change them)
+    solutions.py     solutions to the exercises, with checks
+  02-.../
+tests/               runs every example and solution
+```
+
+## Official documentation
+
+The course follows the official Python documentation and refers to it in every lecture:
+
+- [The Python Tutorial](https://docs.python.org/3/tutorial/index.html)
+- [The Python Standard Library](https://docs.python.org/3/library/index.html)
+- [The Python Language Reference](https://docs.python.org/3/reference/index.html)
+- [PEP 8, the style guide for Python code](https://peps.python.org/pep-0008/)
+
+## How this was built
+
+Prepared with the help of Claude Code (Anthropic); reviewed and run by me.
+
+## Licence
+
+[MIT](LICENSE) © 2026 Kalala Gaël Kapia
