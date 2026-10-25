@@ -45,6 +45,7 @@ so the code you read is code that works.
 | 19 | [Modules, packages and the standard library](lectures/19-modules-and-the-standard-library/README.md) | `import` forms, `sys.path` and shadowing, your own modules and packages, `__name__ == "__main__"`, venv and pip, a standard library tour |
 | 20 | [OOP 1: classes and objects](lectures/20-oop-classes-and-objects/README.md) | the problem objects solve, class as blueprint, `__init__`, attributes and methods, what `self` is (with memory diagrams), nouns and verbs to classes |
 | 21 | [OOP 2: encapsulation, properties and special methods](lectures/21-oop-encapsulation-and-special-methods/README.md) | public interface vs internals, `@property`, invariants, class vs instance attributes, `__str__`/`__eq__`/`__add__`/`__lt__`/`__len__`, `@classmethod`, dataclasses |
+| 22 | [OOP 3: inheritance and polymorphism](lectures/22-oop-inheritance-and-polymorphism/README.md) | is-a hierarchies, `super()`, overriding and extending, method lookup order, polymorphism, abstract base classes, duck typing, when not to inherit |
 
 ## How to use this course
 
