@@ -38,6 +38,7 @@ so the code you read is code that works.
 | 12 | [Functions](lectures/12-functions/README.md) | `def` and calls, parameters vs arguments, `return` vs `print`, `None`, the call sequence, decomposition, docstrings |
 | 13 | [Scope and arguments in depth](lectures/13-scope-and-arguments/README.md) | local and global names, LEGB, the call stack, keyword/default/`*args`/`**kwargs`, the mutable default trap |
 | 14 | [Problem solving and algorithms](lectures/14-problem-solving-and-algorithms/README.md) | understand-plan-code-test-review, pseudocode, edge cases, debugging, linear and binary search, selection sort, counting steps (Big-O) |
+| 15 | [Recursion](lectures/15-recursion/README.md) | base and recursive cases, the call stack going down and up, the leap of faith, memoisation, nested structures |
 
 ## How to use this course
 
