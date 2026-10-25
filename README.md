@@ -26,6 +26,7 @@ so the code you read is code that works.
 |---|---|---|
 | 1 | [Getting started: what a program is](lectures/01-getting-started/README.md) | instructions in order, the REPL and scripts, `print`, comments, reading error messages |
 | 2 | [Values, types and variables](lectures/02-values-types-and-variables/README.md) | `int`, `float`, `str`, `bool`, `None`; variables as names tied to values; `x = x + 1`; trace tables |
+| 3 | [Operators and expressions](lectures/03-operators-and-expressions/README.md) | arithmetic, `//` and `%` in practice, precedence, comparisons, `and`/`or`/`not`, short-circuiting, truthiness |
 
 ## How to use this course
 
