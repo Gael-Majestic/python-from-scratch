@@ -31,6 +31,7 @@ so the code you read is code that works.
 | 5 | [Input, output and type conversion](lectures/05-input-output-and-conversion/README.md) | input-processing-output, `input()` returns text, `int`/`float`/`str`/`bool`, planning a small program |
 | 6 | [Making decisions](lectures/06-making-decisions/README.md) | `if`/`elif`/`else`, indentation as structure, branch order, decision tables, `match`, conditional expressions |
 | 7 | [`while` loops](lectures/07-while-loops/README.md) | loop anatomy, trace tables, counter/accumulator/sentinel/validation patterns, `break`/`continue`, infinite loops |
+| 8 | [`for` loops and `range`](lectures/08-for-loops-and-range/README.md) | iterating over sequences, `range`, `for` vs `while`, total/count/best/search patterns, `enumerate`, `zip`, nested loops |
 
 ## How to use this course
 
