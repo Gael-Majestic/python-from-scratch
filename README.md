@@ -40,6 +40,7 @@ so the code you read is code that works.
 | 14 | [Problem solving and algorithms](lectures/14-problem-solving-and-algorithms/README.md) | understand-plan-code-test-review, pseudocode, edge cases, debugging, linear and binary search, selection sort, counting steps (Big-O) |
 | 15 | [Recursion](lectures/15-recursion/README.md) | base and recursive cases, the call stack going down and up, the leap of faith, memoisation, nested structures |
 | 16 | [Comprehensions and functional tools](lectures/16-comprehensions-and-functional-tools/README.md) | list/dict/set comprehensions mapped to loops, generator expressions, functions as values, `lambda`, sorting with `key`, `any`/`all` |
+| 17 | [Errors and exceptions](lectures/17-errors-and-exceptions/README.md) | reading multi-level tracebacks, `try`/`except`/`else`/`finally`, validation loops, raising and custom exceptions, not hiding bugs |
 
 ## How to use this course
 
