@@ -41,6 +41,7 @@ so the code you read is code that works.
 | 15 | [Recursion](lectures/15-recursion/README.md) | base and recursive cases, the call stack going down and up, the leap of faith, memoisation, nested structures |
 | 16 | [Comprehensions and functional tools](lectures/16-comprehensions-and-functional-tools/README.md) | list/dict/set comprehensions mapped to loops, generator expressions, functions as values, `lambda`, sorting with `key`, `any`/`all` |
 | 17 | [Errors and exceptions](lectures/17-errors-and-exceptions/README.md) | reading multi-level tracebacks, `try`/`except`/`else`/`finally`, validation loops, raising and custom exceptions, not hiding bugs |
+| 18 | [Files: text, CSV and JSON](lectures/18-files/README.md) | paths and `pathlib`, `with open`, modes, encodings, `csv`, `json`, programs that remember |
 
 ## How to use this course
 
