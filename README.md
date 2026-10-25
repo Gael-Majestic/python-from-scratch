@@ -29,6 +29,7 @@ so the code you read is code that works.
 | 3 | [Operators and expressions](lectures/03-operators-and-expressions/README.md) | arithmetic, `//` and `%` in practice, precedence, comparisons, `and`/`or`/`not`, short-circuiting, truthiness |
 | 4 | [Strings](lectures/04-strings/README.md) | indexing and slicing with a ruler, immutability, string methods, `split`/`join`, f-string formatting |
 | 5 | [Input, output and type conversion](lectures/05-input-output-and-conversion/README.md) | input-processing-output, `input()` returns text, `int`/`float`/`str`/`bool`, planning a small program |
+| 6 | [Making decisions](lectures/06-making-decisions/README.md) | `if`/`elif`/`else`, indentation as structure, branch order, decision tables, `match`, conditional expressions |
 
 ## How to use this course
 
