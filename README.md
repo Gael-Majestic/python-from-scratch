@@ -34,6 +34,7 @@ so the code you read is code that works.
 | 8 | [`for` loops and `range`](lectures/08-for-loops-and-range/README.md) | iterating over sequences, `range`, `for` vs `while`, total/count/best/search patterns, `enumerate`, `zip`, nested loops |
 | 9 | [Lists](lectures/09-lists/README.md) | indexing and changing lists, methods, `sort` vs `sorted`, aliasing (two names, one list), copies, grids |
 | 10 | [Tuples and sets](lectures/10-tuples-and-sets/README.md) | immutable records, packing and unpacking, unique items, fast membership (hashing), set operations, choosing a collection |
+| 11 | [Dictionaries](lectures/11-dictionaries/README.md) | key-value lookup, `get` and `KeyError`, looping over items, counting and grouping patterns, nested data (JSON shape) |
 
 ## How to use this course
 
