@@ -43,6 +43,7 @@ so the code you read is code that works.
 | 17 | [Errors and exceptions](lectures/17-errors-and-exceptions/README.md) | reading multi-level tracebacks, `try`/`except`/`else`/`finally`, validation loops, raising and custom exceptions, not hiding bugs |
 | 18 | [Files: text, CSV and JSON](lectures/18-files/README.md) | paths and `pathlib`, `with open`, modes, encodings, `csv`, `json`, programs that remember |
 | 19 | [Modules, packages and the standard library](lectures/19-modules-and-the-standard-library/README.md) | `import` forms, `sys.path` and shadowing, your own modules and packages, `__name__ == "__main__"`, venv and pip, a standard library tour |
+| 20 | [OOP 1: classes and objects](lectures/20-oop-classes-and-objects/README.md) | the problem objects solve, class as blueprint, `__init__`, attributes and methods, what `self` is (with memory diagrams), nouns and verbs to classes |
 
 ## How to use this course
 
