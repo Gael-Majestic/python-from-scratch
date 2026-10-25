@@ -48,6 +48,7 @@ so the code you read is code that works.
 | 22 | [OOP 3: inheritance and polymorphism](lectures/22-oop-inheritance-and-polymorphism/README.md) | is-a hierarchies, `super()`, overriding and extending, method lookup order, polymorphism, abstract base classes, duck typing, when not to inherit |
 | 23 | [OOP 4: composition and design](lectures/23-oop-composition-and-design/README.md) | has-a and delegation, composition over inheritance, design principles, a system designed from requirements to class and sequence diagrams to code |
 | 24 | [Iterators, generators and decorators](lectures/24-iterators-generators-and-decorators/README.md) | the iteration protocol, iterable classes, `yield` and lazy pipelines, closures, decorators, context managers |
+| 25 | [Testing, good code, and the final project](lectures/25-testing-and-final-project/README.md) | `assert` and pytest, edge cases, TDD, type hints and style; a command-line to-do app with 18 tests |
 
 ## How to use this course
 
