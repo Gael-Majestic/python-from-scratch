@@ -37,6 +37,7 @@ so the code you read is code that works.
 | 11 | [Dictionaries](lectures/11-dictionaries/README.md) | key-value lookup, `get` and `KeyError`, looping over items, counting and grouping patterns, nested data (JSON shape) |
 | 12 | [Functions](lectures/12-functions/README.md) | `def` and calls, parameters vs arguments, `return` vs `print`, `None`, the call sequence, decomposition, docstrings |
 | 13 | [Scope and arguments in depth](lectures/13-scope-and-arguments/README.md) | local and global names, LEGB, the call stack, keyword/default/`*args`/`**kwargs`, the mutable default trap |
+| 14 | [Problem solving and algorithms](lectures/14-problem-solving-and-algorithms/README.md) | understand-plan-code-test-review, pseudocode, edge cases, debugging, linear and binary search, selection sort, counting steps (Big-O) |
 
 ## How to use this course
 
