@@ -26,8 +26,14 @@ def test_every_lecture_is_complete() -> None:
         assert (lecture / "solutions.py").is_file(), f"{lecture.name}: missing solutions.py"
 
 
-@pytest.mark.parametrize("script", SCRIPTS, ids=lambda p: f"{p.parent.name if p.name == 'solutions.py' else p.parent.parent.name}/{p.name}")
-def test_script_runs(script: Path, monkeypatch: pytest.MonkeyPatch, tmp_path: Path, capsys: pytest.CaptureFixture[str]) -> None:
+@pytest.mark.parametrize(
+    "script",
+    SCRIPTS,
+    ids=lambda p: f"{p.parent.name if p.name == 'solutions.py' else p.parent.parent.name}/{p.name}",
+)
+def test_script_runs(
+    script: Path, monkeypatch: pytest.MonkeyPatch, tmp_path: Path, capsys: pytest.CaptureFixture[str]
+) -> None:
     def no_input(prompt: str = "") -> str:
         raise AssertionError(f"{script.name} called input(); examples must run without a keyboard")
 
