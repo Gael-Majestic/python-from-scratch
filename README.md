@@ -39,6 +39,7 @@ so the code you read is code that works.
 | 13 | [Scope and arguments in depth](lectures/13-scope-and-arguments/README.md) | local and global names, LEGB, the call stack, keyword/default/`*args`/`**kwargs`, the mutable default trap |
 | 14 | [Problem solving and algorithms](lectures/14-problem-solving-and-algorithms/README.md) | understand-plan-code-test-review, pseudocode, edge cases, debugging, linear and binary search, selection sort, counting steps (Big-O) |
 | 15 | [Recursion](lectures/15-recursion/README.md) | base and recursive cases, the call stack going down and up, the leap of faith, memoisation, nested structures |
+| 16 | [Comprehensions and functional tools](lectures/16-comprehensions-and-functional-tools/README.md) | list/dict/set comprehensions mapped to loops, generator expressions, functions as values, `lambda`, sorting with `key`, `any`/`all` |
 
 ## How to use this course
 
