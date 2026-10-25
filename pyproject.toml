@@ -11,3 +11,5 @@ target-version = "py311"
 [tool.ruff.lint]
 # E/W: style errors, F: real mistakes (undefined names, unused imports), I: import order, B: likely bugs
 select = ["E", "W", "F", "I", "B"]
+# B905 wants zip(..., strict=...): useful in production code, noise for beginners (zip is lecture 8).
+ignore = ["B905"]
