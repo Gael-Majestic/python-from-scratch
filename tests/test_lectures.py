@@ -26,6 +26,14 @@ def test_every_lecture_is_complete() -> None:
         assert (lecture / "solutions.py").is_file(), f"{lecture.name}: missing solutions.py"
 
 
+def test_scripts_are_plain_ascii() -> None:
+    """Windows consoles often cannot print characters such as arrows or accents: keep scripts ASCII."""
+    for script in SCRIPTS:
+        text = script.read_text(encoding="utf-8")
+        bad = sorted({ch for ch in text if ord(ch) > 127})
+        assert not bad, f"{script.relative_to(LECTURES)}: non-ASCII characters {bad}"
+
+
 @pytest.mark.parametrize(
     "script",
     SCRIPTS,

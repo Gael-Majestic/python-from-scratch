@@ -44,7 +44,7 @@ with tempfile.TemporaryDirectory() as tmp:
         print(f"  FileNotFoundError: {error.strerror}")
 
     print("\nEncodings: the same text, different bytes")
-    word = "Gaël"  # ë is the letter e with two dots, written in plain ASCII
+    word = "Ga" + chr(235) + "l"  # chr(235) is the letter e with two dots (keeps this file plain ASCII)
     print(f"  {word!r} as UTF-8:  {word.encode('utf-8')}")
     print(f"  {word!r} as cp1252: {word.encode('cp1252')}  <- read as UTF-8 this would fail")
 
