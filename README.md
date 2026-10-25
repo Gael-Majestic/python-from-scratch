@@ -35,6 +35,7 @@ so the code you read is code that works.
 | 9 | [Lists](lectures/09-lists/README.md) | indexing and changing lists, methods, `sort` vs `sorted`, aliasing (two names, one list), copies, grids |
 | 10 | [Tuples and sets](lectures/10-tuples-and-sets/README.md) | immutable records, packing and unpacking, unique items, fast membership (hashing), set operations, choosing a collection |
 | 11 | [Dictionaries](lectures/11-dictionaries/README.md) | key-value lookup, `get` and `KeyError`, looping over items, counting and grouping patterns, nested data (JSON shape) |
+| 12 | [Functions](lectures/12-functions/README.md) | `def` and calls, parameters vs arguments, `return` vs `print`, `None`, the call sequence, decomposition, docstrings |
 
 ## How to use this course
 
