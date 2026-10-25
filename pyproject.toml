@@ -1,7 +1,8 @@
 # Settings for the tools that check the course. The course itself needs only Python 3.11 or newer.
 
 [tool.pytest.ini_options]
-testpaths = ["tests"]
+# tests/ runs every example and solution; the final project has its own pytest suite.
+testpaths = ["tests", "lectures/25-testing-and-final-project/project"]
 addopts = "-q"
 
 [tool.ruff]
