@@ -36,6 +36,7 @@ so the code you read is code that works.
 | 10 | [Tuples and sets](lectures/10-tuples-and-sets/README.md) | immutable records, packing and unpacking, unique items, fast membership (hashing), set operations, choosing a collection |
 | 11 | [Dictionaries](lectures/11-dictionaries/README.md) | key-value lookup, `get` and `KeyError`, looping over items, counting and grouping patterns, nested data (JSON shape) |
 | 12 | [Functions](lectures/12-functions/README.md) | `def` and calls, parameters vs arguments, `return` vs `print`, `None`, the call sequence, decomposition, docstrings |
+| 13 | [Scope and arguments in depth](lectures/13-scope-and-arguments/README.md) | local and global names, LEGB, the call stack, keyword/default/`*args`/`**kwargs`, the mutable default trap |
 
 ## How to use this course
 
